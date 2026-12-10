@@ -1,0 +1,9 @@
+a {
+    color: red;
+}
+a:visited {
+    color :violet;
+}
+a:hover, a:active {
+    color:aquamarine;
+}
